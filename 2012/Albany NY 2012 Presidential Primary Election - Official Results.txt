@@ -1,0 +1,26 @@
+
+<PRE>
+
+
+
+SUMMARY REPORT        PRESIDENTIAL PRIMARY             OFFICIAL
+RUN DATE:05/11/12     2012
+RUN TIME:09:07 AM
+
+                                                       VOTES PERCENT
+
+           PRECINCTS COUNTED (OF 322).  .  .  .  .       322  100.00
+           BALLOTS CAST - TOTAL.  .  .  .  .  .  .     3,021
+           BALLOTS CAST - BLANK.  .  .  .  .  .  .         8     .26
+
+          PRESIDENT OF THE UNITED STATES
+          (VOTE FOR)  1
+           Mitt Romney (REP).  .  .  .  .  .  .  .     1,754   58.54
+           Ron Paul (REP).  .  .  .  .  .  .  .  .       583   19.46
+           Newt Gingrich (REP) .  .  .  .  .  .  .       358   11.95
+           Rick Santorum (REP) .  .  .  .  .  .  .       301   10.05
+                   Total .  .  .  .  .  .  .  .  .     2,996
+              Over Votes .  .  .  .  .  .  .  .  .         2
+             Under Votes .  .  .  .  .  .  .  .  .        23
+
+</PRE>

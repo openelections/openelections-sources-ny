@@ -1,0 +1,21 @@
+
+<PRE>
+OFFICIAL              FEDERAL PRIMARY
+RUN DATE:07/10/12
+RUN TIME:01:11 PM
+
+                                                       VOTES PERCENT
+
+           PRECINCTS COUNTED (OF 319).  .  .  .  .       319  100.00
+           BALLOTS CAST - TOTAL.  .  .  .  .  .  .     1,844
+
+          UNITED STATES SENATOR
+          (VOTE FOR)  1
+           Wendy Long (REP) .  .  .  .  .  .  .  .       867   47.27
+           Bob Turner (REP) .  .  .  .  .  .  .  .       750   40.89
+           George Maragos (REP).  .  .  .  .  .  .       121    6.60
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        96    5.23
+              Over Votes .  .  .  .  .  .  .  .  .         7
+             Under Votes .  .  .  .  .  .  .  .  .         3
+
+</PRE>
