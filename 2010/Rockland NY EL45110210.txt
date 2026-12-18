@@ -1,0 +1,479 @@
+
+SUMMARY REPORT        Rockland County                  OFFICIAL RESULTS
+Run Date:11/24/10     Board of Elections
+RUN TIME:12:15 PM
+
+                                                       VOTES PERCENT
+
+           DISTRICTS COUNTED (OF 270).  .  .  .  .       270  100.00
+           REGISTERED VOTERS - TOTAL .  .  .  .  .         0
+           BALLOTS CAST - TOTAL.  .  .  .  .  .  .    89,290
+           BALLOTS CAST - BLANK.  .  .  .  .  .  .        28     .03
+
+          GOVERNOR AND LIEUTENANT GOVERNOR
+          (VOTE FOR)  1
+              (WITH 270 OF 270 DISTRICTS COUNTED)
+           Andrew M. Cuomo (DEM)  .  .  .  .  .  .    46,896   54.71
+           Carl P. Paladino (REP) .  .  .  .  .  .    26,425   30.83
+           Carl P. Paladino (CON) .  .  .  .  .  .     5,107    5.96
+           Andrew M. Cuomo (IND)  .  .  .  .  .  .     2,546    2.97
+           Andrew M. Cuomo (WOR)  .  .  .  .  .  .     1,892    2.21
+           Jimmy McMillan (RDH).  .  .  .  .  .  .       729     .85
+           Howie Hawkins (GRN) .  .  .  .  .  .  .       634     .74
+           Carl P. Paladino (TXP) .  .  .  .  .  .       586     .68
+           Warren Redlich (LBT).  .  .  .  .  .  .       486     .57
+           Kristin M. Davis (APP) .  .  .  .  .  .       188     .22
+           Charles Barron (FDM).  .  .  .  .  .  .       160     .19
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        76     .09
+            ****** Totals by Candidate ******
+           Andrew M. Cuomo  .  .  .  .  .  .  .  .    51,334   59.88
+           Carl P. Paladino .  .  .  .  .  .  .  .    32,118   37.47
+           Jimmy McMillan.  .  .  .  .  .  .  .  .       729     .85
+           Howie Hawkins .  .  .  .  .  .  .  .  .       634     .74
+           Warren Redlich.  .  .  .  .  .  .  .  .       486     .57
+           Kristin M. Davis .  .  .  .  .  .  .  .       188     .22
+           Charles Barron.  .  .  .  .  .  .  .  .       160     .19
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        76     .09
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    85,725
+              Over Votes .  .  .  .  .  .  .  .  .       215
+             Under Votes .  .  .  .  .  .  .  .  .     3,068
+
+          COMPTROLLER
+          (VOTE FOR)  1
+              (WITH 270 OF 270 DISTRICTS COUNTED)
+           Thomas P. DiNapoli (DEM)  .  .  .  .  .    38,208   46.04
+           Harry Wilson (REP)  .  .  .  .  .  .  .    32,485   39.14
+           Harry Wilson (CON)  .  .  .  .  .  .  .     5,721    6.89
+           Harry Wilson (IND)  .  .  .  .  .  .  .     2,694    3.25
+           Thomas P. DiNapoli (WOR)  .  .  .  .  .     2,434    2.93
+           Julia A. Willebrand (GRN) .  .  .  .  .     1,116    1.34
+           John Gaetani (LBT)  .  .  .  .  .  .  .       307     .37
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        31     .04
+            ****** Totals by Candidate ******
+           Harry Wilson  .  .  .  .  .  .  .  .  .    40,900   49.28
+           Thomas P. DiNapoli  .  .  .  .  .  .  .    40,642   48.97
+           Julia A. Willebrand .  .  .  .  .  .  .     1,116    1.34
+           John Gaetani  .  .  .  .  .  .  .  .  .       307     .37
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        31     .04
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    82,996
+              Over Votes .  .  .  .  .  .  .  .  .        74
+             Under Votes .  .  .  .  .  .  .  .  .     5,938
+
+          ATTORNEY GENERAL
+          (VOTE FOR)  1
+              (WITH 270 OF 270 DISTRICTS COUNTED)
+           Eric T. Schneiderman (DEM).  .  .  .  .    40,009   47.91
+           Dan Donovan (REP).  .  .  .  .  .  .  .    32,094   38.43
+           Dan Donovan (CON).  .  .  .  .  .  .  .     6,536    7.83
+           Eric T. Schneiderman (IND).  .  .  .  .     2,195    2.63
+           Eric T. Schneiderman (WOR).  .  .  .  .     2,173    2.60
+           Carl E. Person (LBT).  .  .  .  .  .  .       376     .45
+           Ramon J. Jimenez (FDM) .  .  .  .  .  .        95     .11
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        34     .04
+            ****** Totals by Candidate ******
+           Eric T. Schneiderman.  .  .  .  .  .  .    44,377   53.14
+           Dan Donovan.  .  .  .  .  .  .  .  .  .    38,630   46.26
+           Carl E. Person.  .  .  .  .  .  .  .  .       376     .45
+           Ramon J. Jimenez .  .  .  .  .  .  .  .        95     .11
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        34     .04
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    83,512
+              Over Votes .  .  .  .  .  .  .  .  .        90
+             Under Votes .  .  .  .  .  .  .  .  .     5,406
+
+          UNITED STATES SENATOR
+          (VOTE FOR)  1
+              (WITH 270 OF 270 DISTRICTS COUNTED)
+           Charles E. Schumer (DEM)  .  .  .  .  .    46,381   55.03
+           Jay Townsend (REP)  .  .  .  .  .  .  .    26,186   31.07
+           Jay Townsend (CON)  .  .  .  .  .  .  .     5,661    6.72
+           Charles E. Schumer (IND)  .  .  .  .  .     3,017    3.58
+           Charles E. Schumer (WOR)  .  .  .  .  .     2,254    2.67
+           Colia Clark (GRN).  .  .  .  .  .  .  .       487     .58
+           Randy A. Credico (LBT) .  .  .  .  .  .       266     .32
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        24     .03
+            ****** Totals by Candidate ******
+           Charles E. Schumer  .  .  .  .  .  .  .    51,652   61.29
+           Jay Townsend  .  .  .  .  .  .  .  .  .    31,847   37.79
+           Colia Clark.  .  .  .  .  .  .  .  .  .       487     .58
+           Randy A. Credico .  .  .  .  .  .  .  .       266     .32
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        24     .03
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    84,276
+              Over Votes .  .  .  .  .  .  .  .  .        49
+             Under Votes .  .  .  .  .  .  .  .  .     4,965
+
+          UNITED STATES SENATOR
+          (VOTE FOR)  1
+              (WITH 270 OF 270 DISTRICTS COUNTED)
+           Kirsten E. Gillibrand (DEM)  .  .  .  .    42,053   50.49
+           Joseph J. DioGuardi (REP) .  .  .  .  .    29,316   35.20
+           Joseph J. DioGuardi (CON) .  .  .  .  .     5,833    7.00
+           Kirsten E. Gillibrand (IND)  .  .  .  .     2,778    3.34
+           Kirsten E. Gillibrand (WOR)  .  .  .  .     2,237    2.69
+           Cecile A. Lawrence (GRN)  .  .  .  .  .       442     .53
+           Joseph Huff (RDH).  .  .  .  .  .  .  .       230     .28
+           John Clifton (LBT)  .  .  .  .  .  .  .       194     .23
+           Vivia Morgan (APP)  .  .  .  .  .  .  .       145     .17
+           Bruce Blakeman (TRP).  .  .  .  .  .  .        41     .05
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        14     .02
+            ****** Totals by Candidate ******
+           Kirsten E. Gillibrand  .  .  .  .  .  .    47,068   56.52
+           Joseph J. DioGuardi .  .  .  .  .  .  .    35,149   42.20
+           Cecile A. Lawrence  .  .  .  .  .  .  .       442     .53
+           Joseph Huff.  .  .  .  .  .  .  .  .  .       230     .28
+           John Clifton  .  .  .  .  .  .  .  .  .       194     .23
+           Vivia Morgan  .  .  .  .  .  .  .  .  .       145     .17
+           Bruce Blakeman.  .  .  .  .  .  .  .  .        41     .05
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        14     .02
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    83,283
+              Over Votes .  .  .  .  .  .  .  .  .       124
+             Under Votes .  .  .  .  .  .  .  .  .     5,883
+
+          STATE SUPREME COURT JUSTICE
+          9th Judicial District
+          (VOTE FOR)  4
+              (WITH 270 OF 270 DISTRICTS COUNTED)
+           Linda Christopher (DEM).  .  .  .  .  .    40,535   13.12
+           Colleen D. Duffy (DEM) .  .  .  .  .  .    37,864   12.25
+           Lawrence H. Ecker (DEM).  .  .  .  .  .    36,208   11.72
+           J. Emmett Murphy (DEM) .  .  .  .  .  .    34,379   11.13
+           Matthew J. Byrne (REP) .  .  .  .  .  .    31,936   10.33
+           James Maisano (REP) .  .  .  .  .  .  .    30,868    9.99
+           Gerry Klein (REP).  .  .  .  .  .  .  .    28,223    9.13
+           J. Emmett Murphy (REP) .  .  .  .  .  .    26,685    8.64
+           J. Emmett Murphy (CON) .  .  .  .  .  .     5,995    1.94
+           Matthew J. Byrne (CON) .  .  .  .  .  .     5,770    1.87
+           James Maisano (CON) .  .  .  .  .  .  .     5,757    1.86
+           Lawrence H. Ecker (CON).  .  .  .  .  .     5,358    1.73
+           Linda Christopher (WOR).  .  .  .  .  .     3,039     .98
+           Colleen D. Duffy (WOR) .  .  .  .  .  .     2,736     .89
+           Lawrence H. Ecker (IND).  .  .  .  .  .     2,379     .77
+           J. Emmett Murphy (IND) .  .  .  .  .  .     2,364     .77
+           Lawrence H. Ecker (WOR).  .  .  .  .  .     2,207     .71
+           Matthew J. Byrne (IND) .  .  .  .  .  .     2,182     .71
+           James Maisano (IND) .  .  .  .  .  .  .     2,076     .67
+           James Alexander Burke (RTL)  .  .  .  .     1,372     .44
+           Matthew J. Byrne (RTL) .  .  .  .  .  .       936     .30
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .       141     .05
+            ****** Totals by Candidate ******
+           J. Emmett Murphy .  .  .  .  .  .  .  .    69,423   22.47
+           Lawrence H. Ecker.  .  .  .  .  .  .  .    46,152   14.94
+           Linda Christopher.  .  .  .  .  .  .  .    43,574   14.10
+           Matthew J. Byrne .  .  .  .  .  .  .  .    40,824   13.21
+           Colleen D. Duffy .  .  .  .  .  .  .  .    40,600   13.14
+           James Maisano .  .  .  .  .  .  .  .  .    38,701   12.52
+           Gerry Klein.  .  .  .  .  .  .  .  .  .    28,223    9.13
+           James Alexander Burke  .  .  .  .  .  .     1,372     .44
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .       141     .05
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .   309,010
+              Over Votes .  .  .  .  .  .  .  .  .       428
+             Under Votes .  .  .  .  .  .  .  .  .    46,594
+
+          REPRESENTATIVE IN CONGRESS
+          17th Congressional District
+          (VOTE FOR)  1
+              (WITH 185 OF 185 DISTRICTS COUNTED)
+           Eliot L. Engel (DEM).  .  .  .  .  .  .    31,406   55.69
+           Anthony Mele (REP)  .  .  .  .  .  .  .    18,961   33.62
+           York Kleinhandler (CON).  .  .  .  .  .     4,085    7.24
+           Eliot L. Engel (WOR).  .  .  .  .  .  .     1,888    3.35
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        57     .10
+            ****** Totals by Candidate ******
+           Eliot L. Engel.  .  .  .  .  .  .  .  .    33,294   59.04
+           Anthony Mele  .  .  .  .  .  .  .  .  .    18,961   33.62
+           York Kleinhandler.  .  .  .  .  .  .  .     4,085    7.24
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        57     .10
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    56,397
+              Over Votes .  .  .  .  .  .  .  .  .        40
+             Under Votes .  .  .  .  .  .  .  .  .     3,990
+
+          REPRESENTATIVE IN CONGRESS
+          18th Congressional District
+          (VOTE FOR)  1
+              (WITH 58 OF 58 DISTRICTS COUNTED)
+           Nita M. Lowey (DEM) .  .  .  .  .  .  .     9,395   52.27
+           Jim Russell (REP).  .  .  .  .  .  .  .     6,142   34.17
+           Jim Russell (CON).  .  .  .  .  .  .  .     1,340    7.45
+           Nita M. Lowey (IND) .  .  .  .  .  .  .       566    3.15
+           Nita M. Lowey (WOR) .  .  .  .  .  .  .       465    2.59
+           Cortes DeRussy   .  .  .  .  .  .  .  .        40     .22
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        27     .15
+            ****** Totals by Candidate ******
+           Nita M. Lowey .  .  .  .  .  .  .  .  .    10,426   58.00
+           Jim Russell.  .  .  .  .  .  .  .  .  .     7,482   41.62
+           Cortes DeRussy   .  .  .  .  .  .  .  .        40     .22 
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        27     .15
+                       *********************************
+                   Total .  .  .  .  .  .  .  .  .    17,975
+              Over Votes .  .  .  .  .  .  .  .  .         9
+             Under Votes .  .  .  .  .  .  .  .  .     1,256
+
+          REPRESENTATIVE IN CONGRESS
+          19th Congressional District
+          (VOTE FOR)  1
+              (WITH 27 OF 27 DISTRICTS COUNTED)
+           John J. Hall (DEM)  .  .  .  .  .  .  .     3,920   42.99
+           Nan Hayworth (REP)  .  .  .  .  .  .  .     3,713   40.72
+           Nan Hayworth (CON)  .  .  .  .  .  .  .       872    9.56
+           John J. Hall (WOR)  .  .  .  .  .  .  .       325    3.56
+           Nan Hayworth (IND)  .  .  .  .  .  .  .       252    2.76
+           Neil DiCarlo  .  .  .  .  .  .  .  .  .        29     .32
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         7     .07
+            ****** Totals by Candidate ******
+           Nan Hayworth  .  .  .  .  .  .  .  .  .     4,837   53.05
+           John J. Hall  .  .  .  .  .  .  .  .  .     4,245   46.56
+           Neil DiCarlo  .  .  .  .  .  .  .  .  .        29     .32
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         7     .07
+                       *********************************
+                   Total .  .  .  .  .  .  .  .  .     9,118
+              Over Votes .  .  .  .  .  .  .  .  .        10
+             Under Votes .  .  .  .  .  .  .  .  .       495
+
+          STATE SENATOR
+          38th District
+          (VOTE FOR)  1
+              (WITH 270 OF 270 DISTRICTS COUNTED)
+           David S. Carlucci (DEM).  .  .  .  .  .    43,043   50.30
+           C. Scott Vanderhoef (REP) .  .  .  .  .    32,255   37.69
+           C. Scott Vanderhoef (CON) .  .  .  .  .     4,867    5.69
+           David S. Carlucci (WOR).  .  .  .  .  .     3,767    4.40
+           C. Scott Vanderhoef (IND) .  .  .  .  .     1,602    1.87
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        39     .05
+            ****** Totals by Candidate ******
+           David S. Carlucci.  .  .  .  .  .  .  .    46,810   54.70
+           C. Scott Vanderhoef .  .  .  .  .  .  .    38,724   45.25
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        39     .05
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    85,573
+              Over Votes .  .  .  .  .  .  .  .  .       117
+             Under Votes .  .  .  .  .  .  .  .  .     3,318
+
+          MEMBER OF ASSEMBLY
+          94th Assembly District
+          (VOTE FOR)  1
+              (WITH 124 OF 124 DISTRICTS COUNTED)
+           Kenneth P. Zebrowski (DEM).  .  .  .  .    21,067   53.45
+           Frank P. Sparaco (REP) .  .  .  .  .  .    13,366   33.91
+           Frank P. Sparaco (CON) .  .  .  .  .  .     2,619    6.65
+           Kenneth P. Zebrowski (IND).  .  .  .  .     1,578    4.00
+           Frank P. Sparaco (WOR) .  .  .  .  .  .       765    1.94
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        17     .04
+            ****** Totals by Candidate ******
+           Kenneth P. Zebrowski.  .  .  .  .  .  .    22,645   57.46
+           Frank P. Sparaco .  .  .  .  .  .  .  .    16,750   42.50
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        17     .04
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    39,412
+              Over Votes .  .  .  .  .  .  .  .  .        45
+             Under Votes .  .  .  .  .  .  .  .  .     2,144
+
+          MEMBER OF ASSEMBLY
+          95th Assembly District
+          (VOTE FOR)  1
+              (WITH 115 OF 115 DISTRICTS COUNTED)
+           Ellen C. Jaffee (DEM)  .  .  .  .  .  .    18,750   55.21
+           Thomas A. Morr (REP).  .  .  .  .  .  .    11,079   32.62
+           Thomas A. Morr (CON).  .  .  .  .  .  .     2,162    6.37
+           Ellen C. Jaffee (WOR)  .  .  .  .  .  .     1,033    3.04
+           Ellen C. Jaffee (IND)  .  .  .  .  .  .       919    2.71
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        19     .06
+            ****** Totals by Candidate ******
+           Ellen C. Jaffee  .  .  .  .  .  .  .  .    20,702   60.96
+           Thomas A. Morr.  .  .  .  .  .  .  .  .    13,241   38.99
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        19     .06
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    33,962
+              Over Votes .  .  .  .  .  .  .  .  .        17
+             Under Votes .  .  .  .  .  .  .  .  .     3,568
+
+          MEMBER OF ASSEMBLY
+          96th Assembly District
+          (VOTE FOR)  1
+              (WITH 13 OF 13 DISTRICTS COUNTED)
+           Nancy Calhoun (REP) .  .  .  .  .  .  .     2,222   46.06
+           Roxanne L. Donnery (DEM)  .  .  .  .  .     1,795   37.21
+           Nancy Calhoun (CON) .  .  .  .  .  .  .       505   10.47
+           Nancy Calhoun (IND) .  .  .  .  .  .  .       167    3.46
+           Roxanne L. Donnery (HEP)  .  .  .  .  .       135    2.80
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         0
+            ****** Totals by Candidate ******
+           Nancy Calhoun .  .  .  .  .  .  .  .  .     2,894   59.99
+           Roxanne L. Donnery  .  .  .  .  .  .  .     1,930   40.01
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         0
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .     4,824
+              Over Votes .  .  .  .  .  .  .  .  .         6
+             Under Votes .  .  .  .  .  .  .  .  .       321
+
+          MEMBER OF ASSEMBLY
+          97th Assembly District
+          (VOTE FOR)  1
+              (WITH 18 OF 18 DISTRICTS COUNTED)
+           Ann G. Rabbitt (REP).  .  .  .  .  .  .     2,093   49.37
+           Myrna Kemnitz (DEM) .  .  .  .  .  .  .     1,510   35.62
+           Ann G. Rabbitt (CON).  .  .  .  .  .  .       282    6.65
+           Ann G. Rabbitt (IND).  .  .  .  .  .  .       197    4.65
+           Myrna Kemnitz (WOR) .  .  .  .  .  .  .       151    3.56
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         6     .14
+            ****** Totals by Candidate ******
+           Ann G. Rabbitt.  .  .  .  .  .  .  .  .     2,572   60.67
+           Myrna Kemnitz .  .  .  .  .  .  .  .  .     1,661   39.18
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         6     .14
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .     4,239
+              Over Votes .  .  .  .  .  .  .  .  .         4
+             Under Votes .  .  .  .  .  .  .  .  .       466
+
+          RAMAPO TOWN COUNCIL
+          (VOTE FOR)  1
+              (WITH 89 OF 89 DISTRICTS COUNTED)
+           Patrick J. Withers (DEM)  .  .  .  .  .    17,139   79.98
+           Patrick J. Withers (CON)  .  .  .  .  .     2,050    9.57
+           Patrick J. Withers (IND)  .  .  .  .  .     1,435    6.70
+           Patrick J. Withers (WOR)  .  .  .  .  .       722    3.37
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        82     .38
+            ****** Totals by Candidate ******
+           Patrick J. Withers  .  .  .  .  .  .  .    21,346   99.62
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        82     .38
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    21,428
+              Over Votes .  .  .  .  .  .  .  .  .         1
+             Under Votes .  .  .  .  .  .  .  .  .     8,200
+
+          RAMAPO TOWN COUNCIL
+          (VOTE FOR)  1
+              (WITH 89 OF 89 DISTRICTS COUNTED)
+           Daniel Friedman (DEM)  .  .  .  .  .  .    15,162   55.83
+           Robert Romanowski (REP).  .  .  .  .  .     9,800   36.09
+           Daniel Friedman (CON)  .  .  .  .  .  .     1,059    3.90
+           Daniel Friedman (IND)  .  .  .  .  .  .       663    2.44
+           Daniel Friedman (WOR)  .  .  .  .  .  .       457    1.68
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        17     .06
+            ****** Totals by Candidate ******
+           Daniel Friedman  .  .  .  .  .  .  .  .    17,341   63.85
+           Robert Romanowski.  .  .  .  .  .  .  .     9,800   36.09
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        17     .06
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    27,158
+              Over Votes .  .  .  .  .  .  .  .  .        23
+             Under Votes .  .  .  .  .  .  .  .  .     2,448
+
+          RAMAPO TOWN JUSTICE
+          (VOTE FOR)  1
+              (WITH 89 OF 89 DISTRICTS COUNTED)
+           David J. Stein (DEM).  .  .  .  .  .  .    17,096   63.36
+           Noah Weinberg (REP) .  .  .  .  .  .  .     6,997   25.93
+           Noah Weinberg (CON) .  .  .  .  .  .  .     1,198    4.44
+           David J. Stein (IND).  .  .  .  .  .  .       969    3.59
+           David J. Stein (WOR).  .  .  .  .  .  .       692    2.56
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        32     .12
+            ****** Totals by Candidate ******
+           David J. Stein.  .  .  .  .  .  .  .  .    18,757   69.51
+           Noah Weinberg .  .  .  .  .  .  .  .  .     8,195   30.37
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        32     .12
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .    26,984
+              Over Votes .  .  .  .  .  .  .  .  .        24
+             Under Votes .  .  .  .  .  .  .  .  .     2,621
+
+          NYACK VILLAGE TRUSTEE
+          (VOTE FOR)  2
+              (WITH 8 OF 8 DISTRICTS COUNTED)
+           Louise Parker (DEM) .  .  .  .  .  .  .     1,440   50.62
+           Steve Knowlton (DEM).  .  .  .  .  .  .     1,388   48.79
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        17     .60
+                   Total .  .  .  .  .  .  .  .  .     2,845
+              Over Votes .  .  .  .  .  .  .  .  .         0
+             Under Votes .  .  .  .  .  .  .  .  .     1,189
+
+          SLOATSBURG VILLAGE TRUSTEE
+          (VOTE FOR)  2
+              (WITH 4 OF 4 DISTRICTS COUNTED)
+           Peter J. Akey (REP) .  .  .  .  .  .  .       649   49.47
+           John M. Bonkoski (REP) .  .  .  .  .  .       637   48.55
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        26    1.98
+                   Total .  .  .  .  .  .  .  .  .     1,312
+              Over Votes .  .  .  .  .  .  .  .  .         0
+             Under Votes .  .  .  .  .  .  .  .  .       636
+
+          PIERMONT VILLAGE TRUSTEE
+          (VOTE FOR)  2
+              (WITH 2 OF 2 DISTRICTS COUNTED)
+           Joan D. Gussow (DEM).  .  .  .  .  .  .       708   51.34
+           Audie Moran (DEM).  .  .  .  .  .  .  .       657   47.64
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .        14    1.02
+                   Total .  .  .  .  .  .  .  .  .     1,379
+              Over Votes .  .  .  .  .  .  .  .  .         0
+             Under Votes .  .  .  .  .  .  .  .  .       655
+
+          SUFFERN VILLAGE TRUSTEE
+          (VOTE FOR)  2
+              (WITH 12 OF 12 DISTRICTS COUNTED)
+           John F. Meehan (DEM).  .  .  .  .  .  .     1,794   29.19
+           Jo Corrigan (DEM).  .  .  .  .  .  .  .     1,675   27.26
+           Frank J. Hagen (REP).  .  .  .  .  .  .     1,147   18.67
+           Robert J. Morris (REP) .  .  .  .  .  .     1,045   17.01
+           Robert J. Morris (CON) .  .  .  .  .  .       239    3.89
+           Frank J. Hagen (CON).  .  .  .  .  .  .       238    3.87
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         7     .11
+            ****** Totals by Candidate ******
+           John F. Meehan.  .  .  .  .  .  .  .  .     1,794   29.19
+           Jo Corrigan.  .  .  .  .  .  .  .  .  .     1,675   27.26
+           Frank J. Hagen.  .  .  .  .  .  .  .  .     1,385   22.54
+           Robert J. Morris .  .  .  .  .  .  .  .     1,284   20.90
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         7     .11
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .     6,145
+              Over Votes .  .  .  .  .  .  .  .  .         8
+             Under Votes .  .  .  .  .  .  .  .  .       687
+
+          WEST HAVERSTRAW VILLAGE TRUSTEE
+          (VOTE FOR)  1
+              (WITH 9 OF 9 DISTRICTS COUNTED)
+           Ramon Lopez (DEM).  .  .  .  .  .  .  .     1,263   53.07
+           David M. Barbera (REP) .  .  .  .  .  .       971   40.80
+           Ramon Lopez (CON).  .  .  .  .  .  .  .        59    2.48
+           Ramon Lopez (WOR).  .  .  .  .  .  .  .        44    1.85
+           Ramon Lopez (IND).  .  .  .  .  .  .  .        42    1.76
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         1     .04
+            ****** Totals by Candidate ******
+           Ramon Lopez.  .  .  .  .  .  .  .  .  .     1,408   59.16
+           David M. Barbera .  .  .  .  .  .  .  .       971   40.80
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         1     .04
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .     2,380
+              Over Votes .  .  .  .  .  .  .  .  .        10
+             Under Votes .  .  .  .  .  .  .  .  .       107
+
+          SUFFERN VILLAGE JUSTICE
+          (VOTE FOR)  1
+              (WITH 12 OF 12 DISTRICTS COUNTED)
+           Richard H. Ackerson (DEM) .  .  .  .  .     1,616   50.26
+           Ernest S. Buonocore (REP) .  .  .  .  .     1,163   36.17
+           Ernest S. Buonocore (CON) .  .  .  .  .       221    6.87
+           Ernest S. Buonocore (IND) .  .  .  .  .       114    3.55
+           Richard H. Ackerson (WOR) .  .  .  .  .       101    3.14
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         0
+            ****** Totals by Candidate ******
+           Richard H. Ackerson .  .  .  .  .  .  .     1,717   53.41
+           Ernest S. Buonocore .  .  .  .  .  .  .     1,498   46.59
+           WRITE-IN.  .  .  .  .  .  .  .  .  .  .         0
+            *********************************
+                   Total .  .  .  .  .  .  .  .  .     3,215
+              Over Votes .  .  .  .  .  .  .  .  .         7
+             Under Votes .  .  .  .  .  .  .  .  .       198
+
+          PROPOSITION 1 Village of Sloatsburg
+          (VOTE FOR)  1
+              (WITH 4 OF 4 DISTRICTS COUNTED)
+           YES  .  .  .  .  .  .  .  .  .  .  .  .       467   53.56
+           NO.  .  .  .  .  .  .  .  .  .  .  .  .       405   46.44
+                   Total .  .  .  .  .  .  .  .  .       872
+              Over Votes .  .  .  .  .  .  .  .  .         1
+             Under Votes .  .  .  .  .  .  .  .  .       101
